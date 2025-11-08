@@ -37,7 +37,7 @@ It demonstrates:
 Make sure you have the following installed:
 ```bash
 pip install numpy matplotlib scikit-learn
-
+```
 
 ## Hello and Welcome
 
